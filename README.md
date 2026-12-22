@@ -1,8 +1,11 @@
-<div align="center">
+<!-- <div align="center">
 
 <h1 align="center">
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&color=F76722&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Mudassir+Junejo!;" />
-</h1>
+</h1> -->
+<div align="center">
+
+<img src="./hero.svg" width="100%" alt="Mudassir Junejo: building RAG pipelines, fine-tuned models and multi-agent workflows" />
 
 
 **Building RAG pipelines, fine-tuned models, and autonomous multi-agent workflows.**
